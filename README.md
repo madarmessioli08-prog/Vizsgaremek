@@ -23,6 +23,6 @@ GitHub: estehban2024-alt
 
 My part: one sentence: frontend, css
 
-My tables: None
+My tables: Kezdőlap, Áttekintés
 
 My screens: Kezdőlap, Áttekintés
