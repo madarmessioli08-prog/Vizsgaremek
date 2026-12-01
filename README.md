@@ -26,3 +26,13 @@ My part: one sentence: frontend, css
 My tables: Kezdőlap, Áttekintés
 
 My screens: Kezdőlap, Áttekintés
+
+# Szemán Milán
+
+GitHub: Szemi0266
+
+My part: one sentence: frontend, css, html
+
+My tables: Functions...
+
+My screens: Functions...
