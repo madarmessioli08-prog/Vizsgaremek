@@ -23,9 +23,9 @@ GitHub: estehban2024-alt
 
 My part: one sentence: frontend, css
 
-My tables: Kezdőlap, Áttekintés
+My tables: designs, animations
 
-My screens: Kezdőlap, Áttekintés
+My screens: pop-up alerts, animations
 
 # Szemán Milán
 
