@@ -1,0 +1,35 @@
+
+[
+  {
+    "id": 1,
+    "nev": "Fizetés",
+    "osszeg": 3500000,
+    "tipus": "Bevétel",
+    "kategoria": "Munka",
+    "datum": "2026-12-01"
+  },
+  {
+    "id": 2,
+    "nev": "Bevásárlás",
+    "osszeg": 55000,
+    "tipus": "Kiadás",
+    "kategoria": "Élelmiszer",
+    "datum": "2026-12-02"
+  },
+  {
+    "id": 3,
+    "nev": "Benzin",
+    "osszeg": 35000,
+    "tipus": "Kiadás",
+    "kategoria": "Közlekedés",
+    "datum": "2026-12-03"
+  },
+  {
+    "id": 4,
+    "nev": "Ajándék",
+    "osszeg": 10000,
+    "tipus": "Bevétel",
+    "kategoria": "Egyéb",
+    "datum": "2026-12-04"
+  }
+]
