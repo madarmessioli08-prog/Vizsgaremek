@@ -1,0 +1,6 @@
+[
+  { "id": 1, "megnevezes": "Heti bevasarlas", "osszeg": -18500, "datum": "2026-12-03", "kategoria_id": 1 },
+  { "id": 2, "megnevezes": "Fizetes", "osszeg": 145000, "datum": "2026-12-01", "kategoria_id": 2 },
+  { "id": 3, "megnevezes": "Berlet", "osszeg": -9500, "datum": "2026-12-02", "kategoria_id": 3 },
+  { "id": 4, "megnevezes": "Kave es peksuti", "osszeg": -2100, "datum": "2026-12-04", "kategoria_id": 1 }
+]
