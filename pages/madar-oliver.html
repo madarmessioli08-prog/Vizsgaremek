@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tranzakciók</title>
+</head>
+<body>
+  <h1>Tranzakciók</h1>
+
+  <table border="1">
+    <thead>
+      <tr>
+        <th>Név</th>
+        <th>Összeg</th>
+        <th>Típus</th>
+        <th>Kategória</th>
+        <th>Dátum</th>
+      </tr>
+    </thead>
+    <tbody id="rows"></tbody>
+  </table>
+
+  <script>
+    const address = "../data/tranzakcio.json";
+
+    async function load() {
+      const response = await fetch(address);
+      const list = await response.json();
+      const tbody = document.getElementById("rows");
+
+      for (let i = 0; i < list.length; i++) {
+        const row = document.createElement("tr");
+
+        const cell1 = document.createElement("td");
+        cell1.textContent = list[i].nev;
+        row.appendChild(cell1);
+
+        const cell2 = document.createElement("td");
+        cell2.textContent = list[i].osszeg + " Ft";
+        row.appendChild(cell2);
+
+        const cell3 = document.createElement("td");
+        cell3.textContent = list[i].tipus;
+        row.appendChild(cell3);
+
+        const cell4 = document.createElement("td");
+        cell4.textContent = list[i].kategoria;
+        row.appendChild(cell4);
+
+        const cell5 = document.createElement("td");
+        cell5.textContent = list[i].datum;
+        row.appendChild(cell5);
+
+        tbody.appendChild(row);
+      }
+    }
+
+    load();
+  </script>
+</body>
+</html>
