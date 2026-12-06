@@ -1,4 +1,5 @@
 
+
 <!DOCTYPE html>
 <html lang="hu">
 <head>
@@ -22,32 +23,11 @@
             </tr>
         </thead>
 
-        <tbody id="adatok">
+        <tbody id="rows">
         </tbody>
     </table>
 
-    <script>
-        fetch("../data/tranzakcio.json")
-            .then(response => response.json())
-            .then(adatok => {
-                let tabla = document.getElementById("adatok");
-
-                for (let i = 0; i < adatok.length; i++) {
-                    let sor = document.createElement("tr");
-
-                    sor.innerHTML = `
-                        <td>${adatok[i].id}</td>
-                        <td>${adatok[i].nev}</td>
-                        <td>${adatok[i].osszeg} Ft</td>
-                        <td>${adatok[i].tipus}</td>
-                        <td>${adatok[i].kategoria}</td>
-                        <td>${adatok[i].datum}</td>
-                    `;
-
-                    tabla.appendChild(sor);
-                }
-            });
-    </script>
+    <script src="script.js"></script>
 
 </body>
 </html>
