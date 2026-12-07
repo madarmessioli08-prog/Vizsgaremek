@@ -1,0 +1,7 @@
+[
+  { "id": 1, "nev": "Élelmiszer", "tipus": "Kiadás", "havi_keret": 60000 },
+  { "id": 2, "nev": "Munka", "tipus": "Bevétel", "havi_keret": 0 },
+  { "id": 3, "nev": "Közlekedés", "tipus": "Kiadás", "havi_keret": 25000 },
+  { "id": 4, "nev": "Szórakozás", "tipus": "Kiadás", "havi_keret": 15000 },
+  { "id": 5, "nev": "Egyéb", "tipus": "Bevétel", "havi_keret": 0 }
+]
