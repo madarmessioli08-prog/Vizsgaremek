@@ -6,6 +6,7 @@ Budgeting app
 Szemán Milán Endre
 Sötét Milán
 Madár Olivér Sándor -> Leader
+https://madarmessioli08-prog.github.io/Vizsgaremek/
 
 # Madár Olivér Sándor
 
