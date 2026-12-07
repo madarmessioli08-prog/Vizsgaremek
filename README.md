@@ -29,7 +29,7 @@ My tables: designs, animations
 
 My screens: pop-up alerts, animations
 
-# Szemán Milán
+# Szemán Milán  https://madarmessioli08-prog.github.io/Vizsgaremek/pages/szeman-milan.html
 
 GitHub: Szemi0266
 
