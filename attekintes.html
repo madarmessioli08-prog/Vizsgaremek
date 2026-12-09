@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="elso.css">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <title>Telly – Áttekintés</title>
+</head>
+<body>
+    <header>
+        <div class="header-inner">
+            <a href="attekintes.html" class="logo-box">
+                <img src="favicon.ico.jpg" alt="Telly Logó">
+                <h1>Telly</h1>
+            </a>
+
+            <nav>
+                <ul>
+                    <li><a href="attekintes.html" class="active">Áttekintés</a></li>
+                    <li><a href="tranzakciok.html">Tranzakciók</a></li>
+                    <li><a href="koltsegvetes.html">Költségvetés</a></li>
+                    <li><a href="tervezes.html">Tervezés</a></li>
+                </ul>
+            </nav>
+
+            <p class="slogan">BE DIFFERENT.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <div class="page-header">
+            <span class="eyebrow">2026. DECEMBER 9.</span>
+            <h2>Áttekintés</h2>
+        </div>
+
+    
+        <section class="hero-card">
+            <div class="hero-content">
+                <span class="eyebrow">MA ELKÖLTHETŐ KERET</span>
+                <div class="hero-amount">18 450 Ft</div>
+                <p class="hero-sub">A havi fix kiadások és megtakarítási célok levonása után ennyit költhetsz ma nyugodtan.</p>
+                
+                <div class="badge-group">
+                    <span class="badge badge-accent">● Ütemterv szerint</span>
+                    <span class="badge">2 közelgő számla</span>
+                    <span class="badge">Nettó vagyon: 2 450 000 Ft</span>
+                </div>
+            </div>
+
+            <div class="hero-chart">
+                <div class="donut-wrapper">
+                    <svg viewBox="0 0 120 120" class="donut-svg">
+                        <circle class="donut-bg" cx="60" cy="60" r="50"></circle>
+                        <circle class="donut-progress" cx="60" cy="60" r="50" stroke-dasharray="314" stroke-dashoffset="119"></circle>
+                    </svg>
+                    <div class="donut-text">
+                        <strong>62%</strong>
+                        <span>felhasználva</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. 3 oszlopos KPI kártyasor -->
+        <section class="grid-3">
+            <div class="card">
+                <span class="eyebrow">HAVI BEVÉTEL</span>
+                <div class="kpi-value">680 000 Ft</div>
+            </div>
+            <div class="card">
+                <span class="eyebrow">EDDIG ELKÖLTVE</span>
+                <div class="kpi-value">421 600 Ft</div>
+            </div>
+            <div class="card">
+                <span class="eyebrow">EDDIG MEGTARTVA</span>
+                <div class="kpi-value text-accent">258 400 Ft</div>
+            </div>
+        </section>
+
+        <!-- 3. Középső szekció (2 oszlop) -->
+        <section class="grid-2">
+            <!-- Számlák -->
+            <div class="card">
+                <div class="card-header">
+                    <h3>Számlák</h3>
+                    <svg class="sparkline" viewBox="0 0 80 24" fill="none">
+                        <path d="M2 18L18 14L34 16L50 8L64 10L78 3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <ul class="clean-list">
+                    <li>
+                        <div>
+                            <strong>Fő folyószámla</strong>
+                            <span class="muted">OTP Bank • Betéti</span>
+                        </div>
+                        <span class="amount">620 000 Ft</span>
+                    </li>
+                    <li>
+                        <div>
+                            <strong>Megtakarítási zseb</strong>
+                            <span class="muted">Revolut • Lekötetlen</span>
+                        </div>
+                        <span class="amount">1 830 000 Ft</span>
+                    </li>
+                    <li class="list-total">
+                        <strong>Nettó vagyon</strong>
+                        <span class="amount">2 450 000 Ft</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Heti összefoglaló -->
+            <div class="card summary-card">
+                <div class="card-header">
+                    <h3>Ezen a héten</h3>
+                </div>
+                <p class="summary-text">
+                    Ezen a héten összesen <strong class="text-accent">34 200 Ft-ot</strong> költöttél, ami <strong>14%-kal kevesebb</strong>, mint a múlt heti átlagod. A legnagyobb kiadásod az élelmiszervásárlás volt.
+                </p>
+                <div class="summary-notes">
+                    <p>• Nincs túllépés egyetlen kategóriában sem.</p>
+                    <p>• A tervezett havi megtakarításod 100%-a teljesült.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Alsó szekció (2 oszlop) -->
+        <section class="grid-2">
+            <!-- Költségvetés áttekintés -->
+            <div class="card">
+                <div class="card-header">
+                    <h3>Költségvetés dióhéjban</h3>
+                    <a href="koltsegvetes.html" class="btn-pill">Összes keret</a>
+                </div>
+                <div class="progress-list">
+                    <div class="progress-item">
+                        <div class="progress-top">
+                            <span><i class="dot dot-dark"></i>Élelmiszer</span>
+                            <span class="amount">84 000 / 120 000 Ft</span>
+                        </div>
+                        <div class="progress-track">
+                            <div class="progress-fill" style="width: 70%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="progress-item">
+                        <div class="progress-top">
+                            <span><i class="dot dot-accent"></i>Lakhatás és rezsi</span>
+                            <span class="amount">165 000 / 170 000 Ft</span>
+                        </div>
+                        <div class="progress-track">
+                            <div class="progress-fill accent-fill" style="width: 97%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="progress-item">
+                        <div class="progress-top">
+                            <span><i class="dot dot-muted"></i>Szórakozás és étterem</span>
+                            <span class="amount">28 500 / 60 000 Ft</span>
+                        </div>
+                        <div class="progress-track">
+                            <div class="progress-fill" style="width: 47%;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Közelgő számlák -->
+            <div class="card">
+                <div class="card-header">
+                    <h3>Közelgő tételek</h3>
+                    <a href="tranzakciok.html" class="btn-pill">Összes tétel</a>
+                </div>
+                <ul class="clean-list">
+                    <li>
+                        <div>
+                            <strong>Telekom otthoni csomag</strong>
+                            <span class="muted">Esedékes: Dec. 12.</span>
+                        </div>
+                        <span class="amount">14 990 Ft</span>
+                    </li>
+                    <li>
+                        <div>
+                            <strong>Edzőterem bérlet</strong>
+                            <span class="muted">Esedékes: Dec. 15.</span>
+                        </div>
+                        <span class="amount">19 500 Ft</span>
+                    </li>
+                    <li>
+                        <div>
+                            <strong>Spotify Duo előfizetés</strong>
+                            <span class="muted">Esedékes: Dec. 18.</span>
+                        </div>
+                        <span class="amount">2 490 Ft</span>
+                    </li>
+                </ul>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
